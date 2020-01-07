@@ -1,7 +1,7 @@
 SZE-GIVK GKLB_INTM038 (Gépi Látás) Dobókocka számláló projekt
 
-## 1. Feladat kiírás
-Feladat kiírás
+## 1. Feladat leírás
+Adott képek képek feldolgozása amik dobókockákat ábrázolnak. Feldolgozás módja: háttér kiszűrés, kép transzformáció úgy hogy a lehető legnagyobb hatékonysággal megállapítható legyen a dobókockákon található pöttyök. Kiszűrt pöttyök detektálása és megszámolása, eredmény kiírása.
 
 ## 2. Felhasznált technológiák
 - Python (3.8.0)
@@ -33,12 +33,12 @@ Feladat kiírás
 
 - eredeti kép beolvasása (img0 változó)
 - eredeti kép szürkeárnyalatossá transzformálása (`cv2.COLOR_BGR2GRAY` függvény, img1 változó)
-- simítás transzformáció (cv2.medianBlur függvény, img2 változó)
-- bináris küszöbölés transzformáció (cv2.threshold függvény, img3 változó)
-- alakzat-kereső algoritmus futtatása (cv2.SimpleBlobDetector_Params függvény, dots változó)
-- ha az algoritmus által talált alakzatokat tartalmazó lista elemeinek száma nagyobb, mint nulla, az alakzatok körvonalának rajzolása és az alakzatok számának kiírása a képre (im_with_keypoints)
+- simítás transzformáció (`cv2.medianBlur` függvény, img2 változó)
+- bináris küszöbölés transzformáció (`cv2.threshold` függvény, img3 változó)
+- alakzat-kereső algoritmus futtatása (`cv2.SimpleBlobDetector_Params` függvény, dots változó)
+- ha az algoritmus által talált alakzatokat tartalmazó lista elemeinek száma nagyobb, mint nulla, az alakzatok körvonalának rajzolása és az alakzatok számának kiírása a képre (`im_with_keypoints`)
 - ha az algoritmus nem talál zárt alakzatokat, amik megfelelnek a beállított paramétereknek, a bináris képen invertálás végrehajtása és az algoritmus újból futtatása, módosított paraméterekkel (alap felvetés: világos felszínű kockán sötét pöttyök keresése)
-- kép megjelenítése az alakzatok körvonalával és a találatok számával (im_with_keypoints)
+- kép megjelenítése az alakzatok körvonalával és a találatok számával (`im_with_keypoints`)
 - várakozás felhasználói beavatkozásra (billentyűzet). Ha a leütött gomb az "Esc", megszakítja az alkalmazás futását.
 ## 5. Tesztelés
 A kereső algoritmus paramétereinek optimalizálásával x%-os találati arány volt elérhető, a rendelkezésre álló minták feldolgozása során.
