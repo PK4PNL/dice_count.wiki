@@ -29,7 +29,7 @@ Feladat kiírás
 - ha az algoritmus nem talál zárt alakzatokat, amik megfelelnek a beállított paramétereknek, a bináris képen invertálás végrehajtása és az algoritmus újból futtatása, módosított paraméterekkel (alap felvetés: világos felszínű kockán sötét pöttyök keresése)
 - kép megjelenítése az alakzatok körvonalával és a találatok számával (im_with_keypoints)
 - várakozás felhasználói beavatkozásra (billentyűzet). Ha a leütött gomb az "Esc", megszakítja az alkalmazás futását.
-5. Validáció
+5. Tesztelés
 A kereső algoritmus paramétereinek optimalizálásával x%-os találati arány volt elérhető, a rendelkezésre álló minták feldolgozása során.
 A változtatott paraméterek:
 Simítás transzformáció, kernel mérete `img2 = cv2.medianBlur(img1, 19)`
