@@ -10,16 +10,27 @@ Feladat kiírás
 - Numpy (1.17.4)
 
 3. Alkalmazás bemutatása
+
 3.1 Jellege: konzolos alkalmazás a feldolgozott képek grafikus megjelenítésével
+
 3.2 Bemenet: egy könyvtárban lévő, dobókockákat ábrázoló fényképek/3D modellek
+
 3.3 Feldolgozás: 
+
 3.3.1 Szükséges library-k importálása ( CV2, OS, sys, numpy)
+
 3.3.2 Megadott könyvtárban lévő fájlnevek beolvasása listába
+
 3.3.3 A lista elemein for ciklussal végig haladva, meghivatkozzuk a detect függvényt, paraméterként átadva a fájlok elérési útvonalát.
+
 3.3.4 A kereső algoritmus (detect függvény) futtatása
-3.3.5 Az összes elem feldolgozása után várakozás felhasználói beavatkozásra (billentyűzet), az alkalmazás bezárása.
-3.4 Kimenet: a feldolgozott képek megjelenítése, a találatok körvonalával és számával.
+
+3.3.5 Az összes elem feldolgozása után várakozás felhasználói beavatkozásra (billentyűzet), az alkalmazás bezárása
+
+3.4 Kimenet: a feldolgozott képek megjelenítése, a találatok körvonalával és számával
+
 4. Kereső algoritmus specifikálása
+
 - eredeti kép beolvasása (img0 változó)
 - eredeti kép szürkeárnyalatossá transzformálása (`cv2.COLOR_BGR2GRAY` függvény, img1 változó)
 - simítás transzformáció (cv2.medianBlur függvény, img2 változó)
@@ -31,8 +42,9 @@ Feladat kiírás
 - várakozás felhasználói beavatkozásra (billentyűzet). Ha a leütött gomb az "Esc", megszakítja az alkalmazás futását.
 5. Tesztelés
 A kereső algoritmus paramétereinek optimalizálásával x%-os találati arány volt elérhető, a rendelkezésre álló minták feldolgozása során.
+
 A változtatott paraméterek:
-Simítás transzformáció, kernel mérete `img2 = cv2.medianBlur(img1, 19)`
-Bináris küszöbölés alsó határa `ret, img3 = cv2.threshold(img2, 100, 255, 0)`
-Alakzat-kereső algoritmusnál az alakzat területének alsó határa `params.minArea = 100` és ovalitása `params.minCircularity = 0.2`.
+- Simítás transzformáció, kernel mérete `img2 = cv2.medianBlur(img1, 19)`
+- Bináris küszöbölés alsó határa `ret, img3 = cv2.threshold(img2, 100, 255, 0)`
+- Alakzat-kereső algoritmusnál az alakzat területének alsó határa `params.minArea = 100` és ovalitása `params.minCircularity = 0.2`.
 
