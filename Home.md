@@ -1,7 +1,7 @@
 SZE-GIVK GKLB_INTM038 (Gépi Látás) Dobókocka számláló projekt
 
 ## 1. Feladat leírás
-Adott képek képek feldolgozása amik dobókockákat ábrázolnak. Feldolgozás módja: háttér kiszűrés, kép transzformáció úgy hogy a lehető legnagyobb hatékonysággal megállapítható legyen a dobókockákon található pöttyök. Kiszűrt pöttyök detektálása és megszámolása, eredmény kiírása.
+Adott képek feldolgozása, amik dobókockákat ábrázolnak. A feldolgozás módja: több transzformáció végrehajtása a képen, hogy a lehető legnagyobb hatékonysággal megállapítható legyen a dobókockákon található pöttyök száma. A kiszűrt pöttyök detektálása és megszámlálása, az eredmény kiírása.
 
 ## 2. Felhasznált technológiák
 - Python (3.8.0)
